@@ -1,5 +1,4 @@
-![](https://i.imgur.com/OQB9hi5.jpg)
-<img src='https://i.imgur.com/OQB9hi5.jpg' width='400px'/>
+<img src='https://i.imgur.com/OQB9hi5.jpg' width='400px' align='center'/>
 
 ## 자유프로젝트 웹 B 팀 : 🆈🅰🅷🆃🆉🅴🅴 🎲
 
