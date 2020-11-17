@@ -1,4 +1,4 @@
-## 🃏 🅓 🅤 🅧 🅘 🅣 🐤
+## [🃏 🅓 🅤 🅧 🅘 🅣 🐤](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki)
 
 #### Ground Rule
 
