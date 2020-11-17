@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/OQB9hi5.jpg' width='400px' align='center'/>
+<p align="center"><img src='https://i.imgur.com/OQB9hi5.jpg' width='400px'/></p>
 
 ## 자유프로젝트 웹 B 팀 : 🆈🅰🅷🆃🆉🅴🅴 🎲
 
