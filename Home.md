@@ -21,4 +21,4 @@
 
 ## 백로그
 
--[스프레드 시트 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
+- [스프레드 시트 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
