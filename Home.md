@@ -19,6 +19,7 @@
 |18:00 ~ 18:30 | 💻 |  💻 |  💻 |  💻 | 회 |
 |18:30 ~ 19:00 | 회고 | 회고 | 회고 | 회고 | 고 |
 
-## 백로그
+## 프로젝트 기획 관련
 
+- [Figma 링크](https://www.figma.com/file/gBiR5LNC9EPyGSV0BGqBFP/%EB%8D%95%EC%8B%AF?node-id=3%3A94)
 - [스프레드 시트 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
