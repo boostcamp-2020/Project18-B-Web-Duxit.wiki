@@ -18,3 +18,7 @@
 |17:00 ~ 18:00 | 발 | 발 | 발 | 발 | 마스터 피드백 |
 |18:00 ~ 18:30 | 💻 |  💻 |  💻 |  💻 | 회 |
 |18:30 ~ 19:00 | 회고 | 회고 | 회고 | 회고 | 고 |
+
+## 백로그
+
+-[스프레드 시트 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
