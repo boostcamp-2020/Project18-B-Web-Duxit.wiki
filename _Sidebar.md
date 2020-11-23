@@ -5,7 +5,7 @@
 - [issue, PR 템플릿](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/team-template)
 
 ### Project
-- [Socket API 명세서]()
+- [Socket API 명세서](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Socket-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### Daily Scrum
 - [스크럼 달력](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Daily-Scrum)
