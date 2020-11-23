@@ -4,6 +4,9 @@
 - [common rule](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Ground-Rule)
 - [issue, PR 템플릿](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/team-template)
 
+### Project
+- [Socket API 명세서]()
+
 ### Daily Scrum
 - [스크럼 달력](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Daily-Scrum)
 
