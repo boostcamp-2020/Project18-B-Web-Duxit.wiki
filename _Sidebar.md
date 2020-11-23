@@ -8,6 +8,8 @@
 ### Project
 - [Socket API 명세서](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Socket-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
+### Mentoring with 🦖
+
 ### Retrospective
 - [1주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 - [1주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2020.11.20-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
