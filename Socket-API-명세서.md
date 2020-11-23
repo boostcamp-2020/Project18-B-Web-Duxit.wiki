@@ -1,3 +1,14 @@
+## 용어 정리
+
+### 플레이어 네이밍
+
+- **Teller** : 해당 턴의 주제를 정하는 사람 (스토리텔러, 이야기꾼)
+- **Guesser** : Teller의 주제를 보고 카드를 선택하고 최종 카드를 선택하는 사람
+- **Player** : Teller + Guesser (게임에 참여하고 있는 모든 사람)
+
+### 화면 네이밍
+- **scoreBoard** : 오리가 징검다리 있는 테두리 화면
+
 # Socket API 명세서
 > 11.23 오후 회의에서 작성
 
@@ -131,12 +142,11 @@ players = [
 | `/* TODO : 오리 움직이는거를 emit해야됨~~ */` |      |  |
 
 ### On (= 서버에서 받았을때)
-| event name       | args  | callback | description               |
-| ---------- | ---- | -------- | ------------------------- |
-| 'select card' |  | { cards: Array<Card>} | 한명의 플레이어의 카드가 정해진 이벤트 |
-| 'select complete' |  | { cards: Array<Card>} | 모든 플레이어의 카드가 정해졌을 때 |
+|       event name       |          args          | callback |              description               |
+|:----------------------:|:----------------------:|:--------:|:--------------------------------------:|
+| 'get guesser decision' |           {}           |          | 한명의 플레이어의 카드가 정해진 이벤트 |
+|  'get all decisions'   | { cards: Array<Card> } |          |   모든 플레이어의 카드가 정해졌을 때   |
 
---- 
 
 ## mix card
 ```
