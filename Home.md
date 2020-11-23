@@ -22,4 +22,4 @@
 ## 프로젝트 기획 관련
 
 - [Figma 링크](https://www.figma.com/file/gBiR5LNC9EPyGSV0BGqBFP/%EB%8D%95%EC%8B%AF?node-id=3%3A94)
-- [Spread sheet 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
+- [Backlog 링크](https://docs.google.com/spreadsheets/d/18pGLuSIgdSSe4sMWajCN_IuqL4Cg47ertXqNfN34uLs/edit?usp=sharing)
