@@ -19,3 +19,5 @@
 
 ### Peer Session
 - [1주차 : 1주 동안 한 일은?](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+
+### 기술 공유
