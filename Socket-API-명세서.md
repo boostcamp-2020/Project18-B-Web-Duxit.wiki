@@ -22,14 +22,14 @@
 ## Main
 ### 방 코드의 유효성 체크
 >  방 입장하기 전에 코드가 유효한지 체크
-#### request
+- request
 
 ```http
 GET /rooms/{roomId}
 ```
 
 ### 방 개설
-#### request
+- request
 
 ```http
 POST /rooms
