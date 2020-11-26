@@ -86,7 +86,8 @@ players = [
 |   event name   |        args        | callback |              description              |
 |:--------------:|:------------------:|:--------:|:-------------------------------------:|
 | 'join player'  |         {roomID: string}         |   Text   |   나의 참가 (서버에서 room에 join 시켜줌)    |
-| 'ready player' | {isReady: boolean} |   Text   |            나의 준비 여부             |
+| 'update player' | {nickname: string, color: string} |   Text   |     내가 정보를 변경했을 때      |
+| 'ready player' | {isReady: boolean} |   Text   |     나의 준비 여부      |
 | 'exit player'  |         {}         |   Text   | 나의 나감  (확실히 필요한지 모르겠음) |
 
 ## who is teller
