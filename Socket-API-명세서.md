@@ -38,6 +38,7 @@ POST /rooms
 #### response
 
 
+
 ## Common(좌측, 우측탭)
 
 ### On
@@ -84,7 +85,7 @@ players = [
 ### Emit
 |   event name   |        args        | callback |              description              |
 |:--------------:|:------------------:|:--------:|:-------------------------------------:|
-| 'join player'  |         {}         |   Text   |   나의 참가 (따로 api 필요없을 듯)    |
+| 'join player'  |         {roomID: string}         |   Text   |   나의 참가 (서버에서 room에 join 시켜줌)    |
 | 'ready player' | {isReady: boolean} |   Text   |            나의 준비 여부             |
 | 'exit player'  |         {}         |   Text   | 나의 나감  (확실히 필요한지 모르겠음) |
 
