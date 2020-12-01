@@ -74,9 +74,9 @@ players = [
 ### On
 |   event name    |                         args                          |                 callback                 |                     description                      |
 |:---------------:|:-----------------------------------------------------:|:----------------------------------------:|:----------------------------------------------------:|
-|    'enter room'    |    { nickname: string, color: string, roomID: string, players: players }                   |                                          |                     처음 룸에 입장했을 때 서버에서 랜덤한 닉네임과 색을 가져온다   |
-| 'update player' | { playerID: string, nickname: string, color: string } |                                          | 새로운 플레이어 참여 혹은 플레이어의 닉네임, 색 변화 |
-|  'exit player'  |                 { playerID: string }                  |                                          |                  다른 플레이어 나감                  |
+|    'enter room'    |    { nickname: string, color: string, roomID: string, players: players }    |   플레이어 정보 저장 + 모든 플레이어 좌측에 렌더링   |                     처음 룸에 입장했을 때 서버에서 랜덤한 닉네임과 색을 가져온다   |
+| 'update player' | { playerID: string, nickname: string, color: string } |   업데이트된 플레이어 정보 업데이트 + 렌더  | 새로운 플레이어 참여 혹은 플레이어의 닉네임, 색 변화 |
+|  'exit player'  |                 { playerID: string }                  |    해당 플레이어 삭제    |                  다른 플레이어 나감                  |
 | 'ready player'  |        { playerID: string, isReady: boolean }         |                                          |              다른 플레이어의 준비 여부               |
 |   'all ready'   |                          {}                           | 5초 안에 게임이 시작된다는 메시지 렌더링 |                  모든 플레이어 준비                  |
 |  'game start'   |                          {}                           |                                          |                   게임 시작 이벤트                   |
