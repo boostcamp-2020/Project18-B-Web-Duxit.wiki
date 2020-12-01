@@ -80,7 +80,7 @@ players = [
 | 'ready player'  |        { playerID: string, isReady: boolean }         |                                          |              다른 플레이어의 준비 여부               |
 |   'all ready'   |                          {}                           | 5초 안에 게임이 시작된다는 메시지 렌더링 |                  모든 플레이어 준비                  |
 |  'game start'   |                          {}                           |                                          |                   게임 시작 이벤트                   |
-|  'game start aborted'   |                          {}                           |                                          |                   게임 시작 이벤트 중단         |
+|  'game start aborted'   |                          {}                           |     중간에 타이머 멈추고 다시 대기 상태로 복귀     |                   게임 시작 이벤트 중단         |
 
 
 ### Emit
