@@ -74,7 +74,7 @@ players = [
 ### On
 |   event name    |                         args                          |                 callback                 |                     description                      |
 |:---------------:|:-----------------------------------------------------:|:----------------------------------------:|:----------------------------------------------------:|
-|    'enter room'    |    { nickname, color, roomID, players: [] }    |   플레이어 정보 저장 + 모든 플레이어 좌측에 렌더링   |                     처음 룸에 입장했을 때 서버에서 랜덤한 닉네임과 색을 가져온다   |
+|    'enter room'    |    { nickname, color, roomID, players: [] }    |   플레이어 정보 저장 + 모든 플레이어 좌측에 렌더링   |                     처음 룸에 입장했을 때<br>서버에서 랜덤한 닉네임과 색을 가져온다   |
 | 'update player' | { playerID, nickname, color } |   업데이트된 플레이어 정보 업데이트 + 렌더  | 새로운 플레이어 참여 혹은 플레이어의 닉네임, 색 변화 |
 |  'exit player'  |                 { playerID }                  |    해당 플레이어 삭제    |                  다른 플레이어 나감                  |
 | 'ready player'  |        { playerID, isReady }         | 준비한 플레이어의 커서 보임 |              다른 플레이어의 준비 여부               |
@@ -106,7 +106,7 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' | { cardId: int, topic: string } | 텔러는 카드가 위로 올라가는 에니메이션, 다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 timeout에 대한 서버의 응답 |
+| 'teller select card' | { cardId: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답 |
 
 ### Emit
 | event name       | args  | callback | description               |
