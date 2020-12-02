@@ -83,12 +83,12 @@ players = [
 
 
 ### Emit
-|   event name   |        args        |      description     |
-|:--------------:|:------------------:|:--------:|:-------------------------------------:|
-| 'join player'  |         {roomID: string}         |    나의 참가 (서버에서 room에 join 시켜줌)    |
-| 'update player' | {nickname: string, color: string} |     내가 정보를 변경했을 때      |
-| 'ready player' | { isReady: boolean } |  나의 준비 여부      |
-| 'exit player'  |         {}         |  나의 나감  (확실히 필요한지 모르겠음) |
+|   event name    |               args                |               description               |     |
+|:---------------:|:---------------------------------:|:---------------------------------------:|:---:|
+|  'join player'  |         {roomID: string}          | 나의 참가 (서버에서 room에 join 시켜줌) |     |
+| 'update player' | {nickname: string, color: string} |         내가 정보를 변경했을 때         |     |
+| 'ready player'  |       { isReady: boolean }        |             나의 준비 여부              |     |
+|  'exit player'  |                {}                 |  나의 나감  (확실히 필요한지 모르겠음)  |     |
 
 ## who is teller
 > 여기서 모두가 카드를 받아야 된다.
