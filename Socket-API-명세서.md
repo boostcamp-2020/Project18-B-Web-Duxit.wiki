@@ -107,12 +107,12 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller time out' | { cardId: int, topic: string } | 받은 데이터를 state에 저장시킨 후 send teller decision 이벤트 발생 | Teller 선택시간 초과 |
+| 'teller select card' | { cardId: int, topic: string } | 받은 데이터 or 랜덤 선택된 데이터를 Game or User에 저장시킨 후 모든 유저들에게 전달 | send teller decision 혹은 timeout에 대한 서버의 응답 |
 
 ### Emit
-| event name       | args  | description               |
+| event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'send teller decision' | { cardId: int, topic: string } | Teller가 카드를 선택했을 때 |
+| 'send teller decision' | { cardId: int, topic: string } |  | Teller가 카드를 선택했을 때 |
 
 
 ## guesser select card
