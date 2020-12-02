@@ -74,22 +74,21 @@ players = [
 ### On
 |   event name    |                         args                          |                 callback                 |                     description                      |
 |:---------------:|:-----------------------------------------------------:|:----------------------------------------:|:----------------------------------------------------:|
-|    'enter room'    |    { nickname: string, color: string, roomID: string, players: players }    |   플레이어 정보 저장 + 모든 플레이어 좌측에 렌더링   |                     처음 룸에 입장했을 때 서버에서 랜덤한 닉네임과 색을 가져온다   |
-| 'update player' | { playerID: string, nickname: string, color: string } |   업데이트된 플레이어 정보 업데이트 + 렌더  | 새로운 플레이어 참여 혹은 플레이어의 닉네임, 색 변화 |
-|  'exit player'  |                 { playerID: string }                  |    해당 플레이어 삭제    |                  다른 플레이어 나감                  |
-| 'ready player'  |        { playerID: string, isReady: boolean }         |                                          |              다른 플레이어의 준비 여부               |
+|    'enter room'    |    { nickname, color, roomID, players: [] }    |   플레이어 정보 저장 + 모든 플레이어 좌측에 렌더링   |                     처음 룸에 입장했을 때 서버에서 랜덤한 닉네임과 색을 가져온다   |
+| 'update player' | { playerID, nickname, color } |   업데이트된 플레이어 정보 업데이트 + 렌더  | 새로운 플레이어 참여 혹은 플레이어의 닉네임, 색 변화 |
+|  'exit player'  |                 { playerID }                  |    해당 플레이어 삭제    |                  다른 플레이어 나감                  |
+| 'ready player'  |        { playerID, isReady }         | 준비한 플레이어의 커서 보임 |              다른 플레이어의 준비 여부               |
 |   'all ready'   |                          {}                           | 5초 안에 게임이 시작된다는 메시지 렌더링 |                  모든 플레이어 준비                  |
-|  'game start'   |                          {}                           |                                          |                   게임 시작 이벤트                   |
 |  'game start aborted'   |                          {}                           |     중간에 타이머 멈추고 다시 대기 상태로 복귀     |                   게임 시작 이벤트 중단         |
 
 
 ### Emit
-|   event name   |        args        | callback |              description              |
+|   event name   |        args        |      description     |
 |:--------------:|:------------------:|:--------:|:-------------------------------------:|
-| 'join player'  |         {roomID: string}         |   Text   |   나의 참가 (서버에서 room에 join 시켜줌)    |
-| 'update player' | {nickname: string, color: string} |   Text   |     내가 정보를 변경했을 때      |
-| 'ready player' | {isReady: boolean} |   Text   |     나의 준비 여부      |
-| 'exit player'  |         {}         |   Text   | 나의 나감  (확실히 필요한지 모르겠음) |
+| 'join player'  |         {roomID: string}         |    나의 참가 (서버에서 room에 join 시켜줌)    |
+| 'update player' | {nickname: string, color: string} |     내가 정보를 변경했을 때      |
+| 'ready player' | { isReady: boolean } |  나의 준비 여부      |
+| 'exit player'  |         {}         |  나의 나감  (확실히 필요한지 모르겠음) |
 
 ## who is teller
 > 여기서 모두가 카드를 받아야 된다.
@@ -99,7 +98,7 @@ players = [
 
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'get round data' | { isTeller: boolean, card: Array<Card> } ||카드와 텔러에 관련된 정보 받아오기|
+| 'get round data' | { tellerID, card: Array<Card> } | 내가 텔러인지 계산해서 isTeller 저장, 카드정보 저장 |카드와 텔러에 관련된 정보 받아오기|
 
 
 ## teller select card
