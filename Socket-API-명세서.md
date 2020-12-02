@@ -107,7 +107,7 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' | { cardId: int, topic: string } | 받은 데이터 or 랜덤 선택된 데이터를 Game or User에 저장시킨 후 모든 유저들에게 전달 | send teller decision 혹은 timeout에 대한 서버의 응답 |
+| 'teller select card' | { cardId: int, topic: string } | 텔러는 카드가 위로 올라가는 에니메이션, 다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 timeout에 대한 서버의 응답 |
 
 ### Emit
 | event name       | args  | callback | description               |
