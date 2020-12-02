@@ -106,12 +106,12 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' | { cardId: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답 |
+| 'teller select card' | { cardID: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답 |
 
 ### Emit
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'send teller decision' | { cardId: int, topic: string } |  | Teller가 카드를 선택했을 때 |
+| 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
 
 
 ## guesser select card
@@ -120,12 +120,12 @@ players = [
 ### Emit
 | event name | args | description |
 | -------- | -------- | -------- |
-| 'send guesser decision' | {cardId: int} | guesser가 카드를 선택했을 때 |
+| 'send guesser decision' | {cardID: int} | guesser가 카드를 선택했을 때 |
 
 ### On 
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'guesser select card' | {cardId: int} | 선택된 카드가 위로 올라가는 애니메이션  | 'send guesser decision' 혹은 timeout에 대한 서버의 응답 |
+| 'guesser select card' | {cardID: int} | 선택된 카드가 위로 올라가는 애니메이션  | 'send guesser decision' 혹은 timeout에 대한 서버의 응답 |
 
 ## guesser waiting
 > Teller가 카드를 고르는 것을 Guesser가 기다리고 있는 화면
