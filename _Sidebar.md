@@ -10,7 +10,8 @@
 
 ### Mentoring with 🦖
 - [1주차 🏃‍♀️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
-- [2주차 🏃‍♀️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [2주차 🏃‍♂️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [3주차 🏃‍♀️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 ### Retrospective
 - [1주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
