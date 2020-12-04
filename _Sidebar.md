@@ -29,6 +29,6 @@
 - 3주차
   - [샛별, 진혁]()
   - [민성]()
-  - [해람]()
+  - [해람](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%95%B4%EB%9E%8C)
 
 ### 기술 공유
