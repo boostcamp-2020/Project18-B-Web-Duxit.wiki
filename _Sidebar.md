@@ -22,7 +22,7 @@
 
 ### Peer Session
 - [1주차 : 1주 동안 한 일은?](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
-- 2주차
+- 2주차 : [데모자료](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/11%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
   - [해람, 샛별](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%ED%95%B4%EB%9E%8C,-%EC%83%9B%EB%B3%84)  
   - [민성, 진혁](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EB%AF%BC%EC%84%B1,%EC%A7%84%ED%98%81)
 - 3주차
