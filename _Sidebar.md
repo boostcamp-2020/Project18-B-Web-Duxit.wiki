@@ -33,3 +33,4 @@
   - [해람](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%95%B4%EB%9E%8C)
 
 ### 기술 공유
+  - [socket.io를 활용한 실시간 채팅 구현](https://jinhyukoo.github.io/js/2020/12/05/socket.io%ED%86%B5%EC%8B%A0.html)
