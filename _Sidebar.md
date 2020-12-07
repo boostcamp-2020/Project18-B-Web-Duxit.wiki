@@ -34,3 +34,4 @@
 
 ### 기술 공유
   - [socket.io를 활용한 실시간 채팅 구현](https://jinhyukoo.github.io/js/2020/12/05/socket.io%ED%86%B5%EC%8B%A0.html)
+  - [TypeScript Migration](https://velog.io/@sbyeol3/JavaScript-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-TypeScript%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-1-Express)
