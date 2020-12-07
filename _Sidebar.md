@@ -14,6 +14,10 @@
 - [3주차 🏃‍♀️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [4주차 🏃‍♂️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 
+### Dev Log
+  - [socket.io를 활용한 실시간 채팅 구현](https://jinhyukoo.github.io/js/2020/12/05/socket.io%ED%86%B5%EC%8B%A0.html)
+  - [TypeScript Migration](https://velog.io/@sbyeol3/JavaScript-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-TypeScript%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-1-Express)
+
 ### Retrospective
 - [1주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 - [1주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2020.11.20-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
@@ -35,6 +39,4 @@
   - [민성](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EB%AF%BC%EC%84%B1)
   - [해람](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%95%B4%EB%9E%8C)
 
-### 기술 공유
-  - [socket.io를 활용한 실시간 채팅 구현](https://jinhyukoo.github.io/js/2020/12/05/socket.io%ED%86%B5%EC%8B%A0.html)
-  - [TypeScript Migration](https://velog.io/@sbyeol3/JavaScript-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-TypeScript%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-1-Express)
+<br>
