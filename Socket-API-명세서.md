@@ -120,12 +120,12 @@ players = [
 ### Emit
 | event name | args | description |
 | -------- | -------- | -------- |
-| 'send guesser decision' | {cardID: int} | guesser가 카드를 선택했을 때 |
+| 'send guesser decision' | { cardID: int } | guesser가 카드를 선택했을 때 |
 
 ### On 
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'guesser select card' | {cardID: int} | 선택된 카드가 위로 올라가는 애니메이션  | 'send guesser decision' 혹은 timeout에 대한 서버의 응답 |
+| 'guesser select card' | {playerID} | 선택된 카드가 위로 올라가는 애니메이션  | 'send guesser decision' <br>혹은 timeout에 대한 서버의 응답 |
 
 ## guesser waiting
 > Teller가 카드를 고르는 것을 Guesser가 기다리고 있는 화면
