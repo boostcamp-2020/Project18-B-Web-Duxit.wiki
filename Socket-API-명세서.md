@@ -159,28 +159,97 @@ players = [
 ```
 추후 작성
 ```
-
 ## discussion
-```
-추후 작성
-```
+### On
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'start discussion' | { topic, cards } | 주제어와 카드를 렌더링  |  어떤 카드가 이야기꾼인지 논의 시작  |
+| 'end discussion' | {} | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
+
+
+### Emit
+> 없음.
 
 ## vote
-```
-추후 작성
-```
+### On
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'end vote' | { cardID } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>클라이언트가 선택한 or 서버가 랜덤으로 지정해준 cardID를 돌려받음. |
+
+### Emit
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'vote card' | { cardID } | 서버는 플레이어와 카드 매칭하여 저장 | 카드 선택 |
 
 ## vote result
 ```
-추후 작성
+players = [
+  {
+    socketID: '12345',
+    submittedCardID: 1,
+    votedCardID: 3,
+    correctScore: 3,
+    bonusScore: 2,
+    // 맞춰서받은점수: 3, => 정답
+    // 속여서받은점수: 1, => 보너스
+    // 스토리텔러로받은점수: 3, => 보너스
+    // 모두틀리거나맞아서받은점수: 2, => 보너스
+  },
+]
 ```
+```
+정답을 맞힌 경우 : +3점 => 정답
+출제자: 맞힌사람 *3점 => 보너스
+내 카드를 선택한 사람이 있는 경우 : +1 * (속인 사람의 수) => 보너스
+모두 정답을 맞힌 경우 : 출제자를 제외한 전원 +2점 => 보너스
+정답자가 1명도 없는 경우 : 출제자를 제외한 전원 +2점 => 보너스
+```
+
+### On
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'get vote result' | {players: [위에 참조]} | 투표 결과화면 |  |
+| 'end vote result' | {} | 다음 씬으로 넘어간다. |  |
+
+### Emit
+> 없음
 
 ## score board
+### On
 ```
-추후 작성
+players: [
+  {
+    socketID: '12345',
+    correctScore: 3,
+    bonusScore: 2,
+    totalScore: 20,
+  },
+]
 ```
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'get round score' | { players: [위에 참조], isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
+
+
+### Emit
+> 없음
 
 ## game end
+
 ```
-추후 작성
+players: [
+  {
+    socketID: '12345',
+    isWinner: false,
+    totalScore: 20
+  },
+]
 ```
+### On
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'game over' | { players: [] } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
+
+
+### Emit
+> 없음?
