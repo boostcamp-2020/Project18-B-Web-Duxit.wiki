@@ -21,6 +21,8 @@
 - [2주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 - [3주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 - [3주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
+- [4주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [4주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 
 ### Peer Session
 - [1주차 : 1주 동안 한 일은?](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
