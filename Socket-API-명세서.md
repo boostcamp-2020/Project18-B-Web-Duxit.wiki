@@ -106,7 +106,7 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' | { cardID: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답 |
+| 'teller select card' | { cardID: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답<br> teller에게만 cardID 보내줌 (확인용) |
 
 ### Emit
 | event name       | args  | callback | description               |
