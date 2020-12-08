@@ -10,7 +10,9 @@
 - **scoreBoard** : 오리가 징검다리 있는 테두리 화면
 
 # Socket API 명세서
-> 11.23 오후 회의에서 작성
+> 11.23 오후 회의에서 작성<br>
+> 12.07 미완성된 부분 작성<br>
+> 12.08 guesser select | 오리 커서 수정
 
 
 | method | desc             |
@@ -45,15 +47,16 @@ POST /rooms
 |     event name    |        args        | callback | description |
 |:-----------------:|:------------------:|:--------:|:-----------:|
 |    'send chat'    | { message: string } | 받아온 채팅 데이터를 채팅창에 추가 | 플레이어가 채팅을 전송했을 때  |
-|    'get players'    | { total: int, players: Array<user> } | 전체 인원 수와 플레이어의 정보를 좌측 탭에 렌더링 | 전체 플레이어의 정보  |
+|    'get players'    | { total: int, players: Array<user> } | 전체 인원 수와 플레이어의 정보를 좌측 탭에 렌더링 | 전체 플레이어의 정보 |
+|    'get duck move'    | { x, y, playerID } | 플레이어 오리커서 렌더 | 플레이어 커서 |
 
 
 ### Emit
-| event name  |      callback       |  description   |
+| event name  |      args       |  description   |
 |:-----------:|:-------------------:|:--------------:|
 | 'send chat' | { message: string } | 나의 채팅 전송 |
-// 다음 주 음성채팅 추가
-// 음성 채팅 참여 여부
+| 'send duck move' |  {x, y}     | 마우스 클릭 or 이동 시 |
+
 
 ## 대기실
 > 게임이 시작하기 전에 게임 시작을 기다리는 상태
@@ -103,16 +106,17 @@ players = [
 
 ## teller select card
 > teller가 해당 라운드의 카드와 주제를 선택했을 때
-### On
-| event name       | args  | callback | description               |
-| ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' | { cardID: int, topic } | 텔러는 카드가 위로 올라가는 에니메이션,<br>다른 유저들은 카드 선택창으로 넘어간다 | send teller decision 혹은 <br>timeout에 대한 서버의 응답<br> teller에게만 cardID 보내줌 (확인용) |
 
 ### Emit
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
 | 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
 
+### On
+| event name       | args  | callback | description               |
+| ---------- | ---- | -------- | ------------------------- |
+| 'teller select card' |  { cardID, topic } | 텔러는 카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만<br> 시간초과 시를 대비  |
+| 'teller decision' | { topic } | 다른 유저들은 카드 선택창으로 넘어간다 | 다른 플레이어에게만 |
 
 ## guesser select card
 > gueeser가 topic에 맞는 카드를 선택하는 화면
@@ -123,17 +127,16 @@ players = [
 | 'send guesser decision' | { cardID: int } | guesser가 카드를 선택했을 때 |
 
 ### On 
-| event name       | args  | callback | description               |
-| ---------- | ---- | -------- | ------------------------- |
-| 'guesser select card' | {playerID} | 선택된 카드가 위로 올라가는 애니메이션  | 'send guesser decision' <br>혹은 timeout에 대한 서버의 응답 |
+| event name | args | callback | description |
+| ------------------------- | ------------ | -------------------------------------- | ----------------------------------------------------------- |
+| 'guesser select card' |  { cardID } |   카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만 보냄<br> 시간초과 시를 대비  |
+| 'other guesser decision' | { playerID } | 선택된 카드가 위로 올라가는 애니메이션 |  |
 
 ## guesser waiting
 > Teller가 카드를 고르는 것을 Guesser가 기다리고 있는 화면
 
 ### Emit
-| event name | args | description |
-| -------- | -------- | -------- |
-| `/* TODO : 오리 움직이는거를 emit해야됨~~ */` |      |  |
+> 없음
 
 ### On 
 | event name            | args              | callback            |        description        |
@@ -144,11 +147,9 @@ players = [
 > Guesser들이 카드를 고르는 것을 모든 player가 기다리는 화면
 
 ### Emit
-| event name | args | description |
-| -------- | -------- | -------- |
-| `/* TODO : 오리 움직이는거를 emit해야됨~~ */` |      |  |
+> 없음
 
-### On (= 서버에서 받았을때)
+### On
 |       event name       |          args          | callback |              description               |
 |:----------------------:|:----------------------:|:--------:|:--------------------------------------:|
 | 'get guesser decision' |           {}           |          | 한명의 플레이어의 카드가 정해진 이벤트 |
@@ -157,8 +158,9 @@ players = [
 
 ## mix card
 ```
-추후 작성
+없음
 ```
+
 ## discussion
 ### On
 | event name | args | callback | description |
@@ -252,4 +254,10 @@ players: [
 
 
 ### Emit
-> 없음?
+> 없음
+
+
+
+
+
+
