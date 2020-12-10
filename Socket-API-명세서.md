@@ -167,12 +167,14 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'start discussion' | { topic, cards } | 주제어와 카드를 렌더링  |  어떤 카드가 이야기꾼인지 논의 시작  |
+| 'start discussion' | {} | 주제어와 카드를 렌더링  |  어떤 카드가 이야기꾼인지 논의 시작  |
 | 'end discussion' | {} | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
-
+| 'all skip' | {} | 모두가 스킵했다는 메시지를 보여줌 | 서버에서 all skip을 emit하고 3초 후 다시 서버에서 end discussion을 emit함 |
 
 ### Emit
-> 없음.
+| event name | args | description |
+|:----------:|:----:|:-----------:|
+| 'skip player' | | player가 스킵했다는 것을 서버에 알림 |
 
 ## vote
 ### On
