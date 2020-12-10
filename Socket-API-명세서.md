@@ -111,6 +111,7 @@ players = [
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
 | 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
+| 'send teller picking' | { cardPosition: int } |  | Teller가 카드위에 마우스를 올렸을 때 |
 
 ### On
 | event name       | args  | callback | description               |
@@ -142,6 +143,7 @@ players = [
 | event name            | args              | callback            |        description        |
 | --------------------- | ----------------- | ------------------- |:-------------------------:|
 | 'get teller decision' | { topic: string } | 주제를 state에 저장 | 주제 선정이 완료되었을 때 |
+| 'get teller picking' | { cardPosition: int } | 현재 올라와 있는 Teller의 카드를 내리고 받은 Teller의 카드를 올림 | Teller가 카드를 고르는 중 |
 
 ## player waiting
 > Guesser들이 카드를 고르는 것을 모든 player가 기다리는 화면
