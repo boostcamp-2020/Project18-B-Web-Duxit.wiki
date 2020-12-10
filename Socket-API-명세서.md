@@ -111,7 +111,7 @@ players = [
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
 | 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
-| 'send teller picking' | { cardPosition: int } |  | Teller가 카드위에 마우스를 올렸을 때 |
+| 'send teller picking' | { cardID: int } |  | Teller가 카드위에 마우스를 올렸을 때 |
 
 ### On
 | event name       | args  | callback | description               |
