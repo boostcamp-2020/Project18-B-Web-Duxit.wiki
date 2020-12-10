@@ -101,7 +101,7 @@ players = [
 
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'get round data' | { tellerID, cards: Array<Card> } | 내가 텔러인지 계산해서 isTeller 저장, 카드정보 저장 |카드와 텔러에 관련된 정보 받아오기|
+| 'get round data' | { tellerID, cards: Array<Card>, endTime } | 내가 텔러인지 계산해서 isTeller 저장, 카드정보 저장 |카드와 텔러에 관련된 정보 받아오기|
 
 
 ## teller select card
@@ -110,7 +110,7 @@ players = [
 ### Emit
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
+| 'send teller decision' | { cardID: int, topic: string, endTime } |  | Teller가 카드를 선택했을 때 |
 | 'send teller picking' | { cardID: int } |  | Teller가 카드위에 마우스를 올렸을 때 |
 
 ### On
