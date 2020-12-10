@@ -159,9 +159,13 @@ players = [
 
 
 ## mix card
-```
-없음
-```
+### On
+> 없음
+
+### Emit
+| event name | args | description |
+|:----------:|:----:|:-----------:|
+| 'mix card end' | | start discussion을 하기 위해 mix card가 끝났다는 것을 서버에 알림 |
 
 ## discussion
 ### On
