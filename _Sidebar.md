@@ -41,4 +41,5 @@
   - [해람](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%95%B4%EB%9E%8C)
 - 4주차
   - [해람, 진혁](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%95%B4%EB%9E%8C-%EC%A7%84%ED%98%81)
+  - [샛별](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%EC%83%9B%EB%B3%84)
 <br>
