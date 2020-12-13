@@ -49,6 +49,7 @@ POST /rooms
 |    'send chat'    | { message: string } | 받아온 채팅 데이터를 채팅창에 추가 | 플레이어가 채팅을 전송했을 때  |
 |    'get players'    | { total: int, players: Array<user> } | 전체 인원 수와 플레이어의 정보를 좌측 탭에 렌더링 | 전체 플레이어의 정보 |
 |    'get duck move'    | { x, y, playerID } | 플레이어 오리커서 렌더 | 플레이어 커서 |
+|    'game terminated'    | {} | 게임을 즉시 종료하고 홈페이지로 이동 | 누군가 나가서 게임 진행이 불가능 해짐 |
 
 
 ### Emit
