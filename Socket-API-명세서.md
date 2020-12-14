@@ -164,17 +164,13 @@ players = [
 > 없음
 
 ### Emit
-| event name | args | description |
-|:----------:|:----:|:-----------:|
-| 'mix card end' | | start discussion을 하기 위해 mix card가 끝났다는 것을 서버에 알림 |
+> 없음
 
 ## discussion
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'start discussion' | {} | 주제어와 카드를 렌더링  |  어떤 카드가 이야기꾼인지 논의 시작  |
-| 'end discussion' | {} | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
-| 'all skip' | {} | 모두가 스킵했다는 메시지를 보여줌 | 서버에서 all skip을 emit하고 3초 후 다시 서버에서 end discussion을 emit함 |
+| 'end discussion' | {skipped: boolean} | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
 
 ### Emit
 | event name | args | description |
