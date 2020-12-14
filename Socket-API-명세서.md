@@ -132,7 +132,7 @@ players = [
 | event name | args | callback | description |
 | ------------------------- | ------------ | -------------------------------------- | ----------------------------------------------------------- |
 | 'guesser select card' |  { cardID } |   카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만 보냄<br> 시간초과 시를 대비  |
-| 'other guesser decision' | { playerID } | 선택된 카드가 위로 올라가는 애니메이션 |  |
+| 'other guesser decision' | { playerID } | 선택된 카드가 떨어지는 애니메이션 |  |
 
 ## guesser waiting
 > Teller가 카드를 고르는 것을 Guesser가 기다리고 있는 화면
@@ -155,7 +155,7 @@ players = [
 ### On
 |       event name       |          args          | callback |              description               |
 |:----------------------:|:----------------------:|:--------:|:--------------------------------------:|
-| 'get guesser decision' |           {}           |          | 한명의 플레이어의 카드가 정해진 이벤트 |
+| 'other guesser decision' | { playerID } | 선택된 카드가 떨어지는 애니메이션 |  |
 |  'get all decisions'   | { cards: Array<Card> } |          |   모든 플레이어의 카드가 정해졌을 때   |
 
 
