@@ -156,7 +156,7 @@ players = [
 |       event name       |          args          | callback |              description               |
 |:----------------------:|:----------------------:|:--------:|:--------------------------------------:|
 | 'other guesser decision' | { playerID } | 선택된 카드가 떨어지는 애니메이션 |  |
-|  'get all decisions'   | { cards: Array<Card> } |          |   모든 플레이어의 카드가 정해졌을 때   |
+|  'get all decisions'   | { cards: Array<Card>, endTime } |          |   모든 플레이어의 카드가 정해졌을 때   |
 
 
 ## mix card
@@ -170,7 +170,7 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'end discussion' | {skipped: boolean} | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
+| 'end discussion' | {skipped: boolean, endTime } | 다음 신으로 이동 | 토론시간이 모두 경과됨 |
 
 ### Emit
 | event name | args | description |
