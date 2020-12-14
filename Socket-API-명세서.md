@@ -117,7 +117,7 @@ players = [
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'teller select card' |  { cardID, topic } | 텔러는 카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만<br> 시간초과 시를 대비  |
+| 'teller select card' |  { cardID, topic, endTime } | 텔러는 카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만<br> 시간초과 시를 대비  |
 | 'teller decision' | { topic, endTime } | 다른 유저들은 카드 선택창으로 넘어간다 | 다른 플레이어에게만 |
 
 ## guesser select card
