@@ -178,17 +178,7 @@ players = [
 | 'skip player' | | player가 스킵했다는 것을 서버에 알림 |
 
 ## vote
-### On
-| event name | args | callback | description |
-|:----------:|:----:|:--------:|:-----------:|
-| 'end vote' | { cardID } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>클라이언트가 선택한 or 서버가 랜덤으로 지정해준 cardID를 돌려받음. |
 
-### Emit
-| event name | args | callback | description |
-|:----------:|:----:|:--------:|:-----------:|
-| 'vote card' | { cardID: int or null } | 서버는 플레이어와 카드 매칭하여 저장 | 카드 선택 |
-
-## vote result
 ```
 players = [
   {
@@ -200,6 +190,19 @@ players = [
   },
 ]
 ```
+
+### On
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'end vote' | { cardID, players: [위에 참조] } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>클라이언트가 선택한 or 서버가 랜덤으로 지정해준 cardID를 돌려받음. |
+
+### Emit
+| event name | args | callback | description |
+|:----------:|:----:|:--------:|:-----------:|
+| 'vote card' | { cardID: int or null } | 서버는 플레이어와 카드 매칭하여 저장 | 카드 선택 |
+
+## vote result
+
 ```
 출제자
 출제자 (0 < 정답자 < 맞추는 사람.length): +3  => 보너스
@@ -214,7 +217,6 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'get vote result' | {players: [위에 참조]} | 투표 결과화면 |  |
 | 'end vote result' | {} | 다음 씬으로 넘어간다. |  |
 
 ### Emit
