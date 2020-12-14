@@ -225,7 +225,7 @@ players = [
 ## score board
 ### On
 ```
-players: [
+scoreData: [
   {
     socketID: '12345',
     correctScore: 3,
@@ -236,7 +236,7 @@ players: [
 ```
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'get round score' | { players: [위에 참조], isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
+| 'get round score' | { round: number, scoreData: [위에 참조], isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
 
 
 ### Emit
@@ -244,19 +244,10 @@ players: [
 
 ## game end
 
-```
-players: [
-  {
-    socketID: '12345',
-    isWinner: false,
-    totalScore: 20
-  },
-]
-```
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'game over' | { players: [] } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
+| 'game over' | { winnerID: string } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
 
 
 ### Emit
