@@ -247,7 +247,7 @@ scoreData: [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'game over' | { winnerID: string } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
+| 'game over' | { winnerID: soketID } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
 
 
 ### Emit
