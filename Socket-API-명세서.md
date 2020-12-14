@@ -111,7 +111,7 @@ players = [
 ### Emit
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'send teller decision' | { cardID: int, topic: string, endTime } |  | Teller가 카드를 선택했을 때 |
+| 'send teller decision' | { cardID: int, topic: string } |  | Teller가 카드를 선택했을 때 |
 | 'send teller picking' | { cardID: int } |  | Teller가 카드위에 마우스를 올렸을 때 |
 
 ### On
@@ -131,7 +131,7 @@ players = [
 ### On 
 | event name | args | callback | description |
 | ------------------------- | ------------ | -------------------------------------- | ----------------------------------------------------------- |
-| 'guesser select card' |  { cardID } |   카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만 보냄<br> 시간초과 시를 대비  |
+| 'guesser select card' |  { cardID, endTime } |   카드가 위로 올라가는 애니메이션  | 해당 플레이어에게만 보냄<br> 시간초과 시를 대비  |
 | 'other guesser decision' | { playerID } | 선택된 카드가 떨어지는 애니메이션 |  |
 
 ## guesser waiting
