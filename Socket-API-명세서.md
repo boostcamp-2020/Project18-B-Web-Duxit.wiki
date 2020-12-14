@@ -186,7 +186,7 @@ players = [
 ### Emit
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'vote card' | `{ cardID || null }` | 서버는 플레이어와 카드 매칭하여 저장 | 카드 선택 |
+| 'vote card' | { cardID: int or null } | 서버는 플레이어와 카드 매칭하여 저장 | 카드 선택 |
 
 ## vote result
 ```
