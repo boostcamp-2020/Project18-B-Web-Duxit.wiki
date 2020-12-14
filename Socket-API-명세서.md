@@ -194,7 +194,7 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'end vote' | { cardID, players: [위에 참조] } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>클라이언트가 선택한 or 서버가 랜덤으로 지정해준 cardID를 돌려받음. |
+| 'end vote' | { players: [위에 참조] } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>현재 플레이어 포함된 정보|
 
 ### Emit
 | event name | args | callback | description |
@@ -224,19 +224,10 @@ players = [
 
 ## score board
 ### On
-```
-scoreData: [
-  {
-    socketID: '12345',
-    correctScore: 3,
-    bonusScore: 2,
-    totalScore: 20,
-  },
-]
-```
+
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'get round score' | { round: number, scoreData: [위에 참조], isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
+| 'get round score' | { round: number, isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
 
 
 ### Emit
