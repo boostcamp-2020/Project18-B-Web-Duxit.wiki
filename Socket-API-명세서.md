@@ -227,8 +227,8 @@ players = [
 
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'get round data' | { tellerID, cards: Array<Card>, endTime } | tellerSelectScene으로 넘어감 |
-| 'game over' | { winnerID: soketID } | 게임 엔드 씬으로 넘어감 |             |
+| 'get round data' | { tellerID, cards: Array<Card>, endTime } | tellerSelectScene으로 넘어감 | 승리 조건이 만족 되지 않아서 다음 텔러의 순서로 넘어감 |
+| 'game end' | { winnerID: soketID } | 게임 엔드 씬으로 넘어감 | 승리 조건이 만족 되어서 게임이 끝남  |
 
 
 ### Emit
