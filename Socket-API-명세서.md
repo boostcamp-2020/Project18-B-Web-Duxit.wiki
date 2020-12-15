@@ -217,7 +217,7 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'end vote result' | {} | 다음 씬으로 넘어간다. |  |
+| 'end vote result' | { round: number } | 스코어 보드 씬으로 넘어간다. |  |
 
 ### Emit
 > 없음
@@ -227,7 +227,8 @@ players = [
 
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'get round score' | { round: number, isGameOver: boolean } |  왼쪽 탭, 가운데 표, 테두리 애니메이션   |             |
+| 'get round data' | { tellerID, cards: Array<Card>, endTime } | tellerSelectScene으로 넘어감 |
+| 'game over' | { winnerID: soketID } | 게임 엔드 씬으로 넘어감 |             |
 
 
 ### Emit
@@ -236,15 +237,12 @@ players = [
 ## game end
 
 ### On
-| event name | args | callback | description |
-|:----------:|:----:|:--------:|:-----------:|
-| 'game over' | { winnerID: soketID } | 오리 렌더링하고<br>우승자 오리는 왕관 + 크게 |             |
-
+> 없음
 
 ### Emit
 > 없음
 
-
+- game end 씬에서 다시하기 버튼을 누르면 waitingRoomScene으로 넘어가야 함
 
 
 
