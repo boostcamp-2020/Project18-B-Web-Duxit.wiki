@@ -58,6 +58,21 @@ POST /rooms
 | 'send chat' | { message: string } | 나의 채팅 전송 |
 | 'send duck move' |  {x, y}     | 마우스 클릭 or 이동 시 |
 
+## voice chat
+> PeerJS을 사용한 보이스 채팅에 관한 메세지
+
+### Emit
+| event name       | args  | callback | description               |
+| ---------- | ---- | -------- | ------------------------- |
+| 'player connect voice' | { id: PeerJS_ID } |  | 보이스 채팅 입장 버튼을 눌렀을 때 |
+| 'player disconnect voice' | { id: PeerJS_ID } |  | 보이스 채팅 나가기 버튼을 눌렀을 때 |
+
+### On
+| event name       | args  | callback | description               |
+| ---------- | ---- | -------- | ------------------------- |
+| 'another voice connected' |  { id: PeerJS_ID } |   | 내가 보이스 채팅에 접속 해 있는 상태에서<br/>다른 플레이어가 보이스 채팅에 접속 했을 때  |
+| 'voice disconnected' | { id: PeerJS_ID } |  | 다른 플레이어가 보이스 채팅에 나갔을 때 |
+
 
 ## 대기실
 > 게임이 시작하기 전에 게임 시작을 기다리는 상태
