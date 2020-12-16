@@ -194,7 +194,7 @@ players = [
 ### On
 | event name | args | callback | description |
 |:----------:|:----:|:--------:|:-----------:|
-| 'end vote' | { players: [위에 참조] } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>현재 플레이어 포함된 정보|
+| 'end vote' | { players: [위에 참조], endTime } | 다음 신으로 이동 | 투표시간이 모두 경과됨.<br>현재 플레이어 포함된 정보|
 
 ### Emit
 | event name | args | callback | description |
