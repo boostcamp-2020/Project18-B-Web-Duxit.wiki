@@ -64,14 +64,14 @@ POST /rooms
 ### Emit
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'player connect voice' | { id: PeerJS_ID } |  | 보이스 채팅 입장 버튼을 눌렀을 때 |
-| 'player disconnect voice' | { id: PeerJS_ID } |  | 보이스 채팅 나가기 버튼을 눌렀을 때 |
+| 'player connect voice' | {} |  | 보이스 채팅 입장 버튼을 눌렀을 때 |
+| 'player disconnect voice' | {} |  | 보이스 채팅 나가기 버튼을 눌렀을 때 |
 
 ### On
 | event name       | args  | callback | description               |
 | ---------- | ---- | -------- | ------------------------- |
-| 'another voice connected' |  { id: PeerJS_ID } |   | 내가 보이스 채팅에 접속 해 있는 상태에서<br/>다른 플레이어가 보이스 채팅에 접속 했을 때  |
-| 'voice disconnected' | { id: PeerJS_ID } |  | 다른 플레이어가 보이스 채팅에 나갔을 때 |
+| 'another voice connected' |  {} |   | 내가 보이스 채팅에 접속 해 있는 상태에서<br/>다른 플레이어가 보이스 채팅에 접속 했을 때  |
+| 'voice disconnected' | {} |  | 다른 플레이어가 보이스 채팅에 나갔을 때 |
 
 
 ## 대기실
