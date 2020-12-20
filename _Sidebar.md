@@ -21,7 +21,7 @@
   - [HTTP에서 HTTPS로 탈바꿈하기](https://www.notion.so/Nginx-express-HTTPS-2dfacaea37894b3e9fb27891e99b11ff)
   - [PeerJS 사용하여 WebRTC 맛보기](https://jinhyukoo.github.io/js/2020/12/13/peerJS%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0.html)
   - [socket.io 정리](https://www.notion.so/WebSocket-socket-io-407c6521b2444ba282a327620c78c813)
-  - [WebRTC와 PeerJS](https://jinhyukoo.github.io/js/2020/12/19/WebRTC%EB%9E%80.html)
+  - [WebRTC와 PeerJS](https://jinhyukoo.github.io/js/2020/12/19/WebRTC%EC%99%80-PeerJS.html)
 ### Retrospective
 - [1주차 데일리 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 - [1주차 그룹 회고](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/2020.11.20-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
