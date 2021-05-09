@@ -7,6 +7,7 @@
 
 ### Project
 - [Socket API 명세서](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/Socket-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [스트레스 테스트](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ### Mentoring with 🦖
 - [1주차 🏃‍♀️](https://github.com/boostcamp-2020/Project18-B-Web-Duxit/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
